@@ -239,7 +239,7 @@ The core innovation of ECOX Labs is the **autonomous AI agent** powered by Googl
 ### AI Model Configuration
 
 ```javascript
-model: "gemini-2.0-flash-thinking-exp-01-21"
+model: "gemini-flash-latest"
 temperature: 0.3  // Deterministic decisions
 maxOutputTokens: 8192
 responseMimeType: "application/json"
